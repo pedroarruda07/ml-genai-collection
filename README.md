@@ -1,17 +1,35 @@
-# 🧠 ML & GenAI Collection
+# ML & GenAI Collection
 
 This repository gathers a selection of my **Machine Learning (ML)** and **Generative AI (GenAI)** experiments, prototypes, and research notebooks.
 It includes both independent exploratory projects and part of my **Master’s thesis work**. Specifically, the part focusing on **efficient fine-tuning of Vision–Language Models (VLMs)** for sign language translation using **offline embeddings**.
 
 All notebooks were developed as part of my continuous learning and research in **ML** and **GenAI**.
 
+---
 
+## 🛠 Technical Stack
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"/>
+  <img width="15"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"/>
+  <img width="15"/>
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="40" alt="huggingface logo" style="border-radius:10px;  "/>
+  <img width="15"/>
+  <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="pytorch logo"/>
+  <img width="15"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="tensorflow logo"/>
+  <img width="15"/>
+  <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="gcp logo"/>
+</div>
+
+---
 
 ## 🧩 Repository Overview
 
 Below is a summary of the notebooks included in this collection. Each entry highlights its goal, the core techniques used, and a space to showcase a representative output.
 
-
+---
 
 ### 🧠 **classification-image-trains.ipynb**
 
@@ -58,7 +76,7 @@ An early prototype of a Generative AI Evaluation Toolkit, designed to automatica
 
 The toolkit supports both single-model and multi-model evaluation flows, complete with built-in metric scoring, pass/fail criteria, and rubric-based comparisons using LLMs themselves (**LLM-as-a-Judge**). This prototype later led to the integration of an evaluation framework @ NOS Inovação.
 
-(It is also very well documented 😆)
+(It was also used to participate in Google's [`Gen AI Intensive Course Capstone Project`](https://www.kaggle.com/competitions/gen-ai-intensive-course-capstone-2025q1) and is therefore very well documented 😆)
 
 #### 🧩 Key Concepts
 
@@ -109,21 +127,7 @@ Read the directory's [`README`](thesis/README.md) for a summary of those noteboo
 
 ---
 
-## 🧩 Technical Stack
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"/>
-  <img width="15"/>
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="40" alt="huggingface logo" style="border-radius:10px;  "/>
-  <img width="15"/>
-  <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="pytorch logo"/>
-  <img width="15"/>
-  <img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="tensorflow logo"/>
-  <img width="15"/>
-  <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="gcp logo"/>
-</div>
 
 
 
